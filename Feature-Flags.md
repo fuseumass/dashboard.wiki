@@ -4,7 +4,7 @@ Feature flag is used to enable or disable a feature during run time. This techni
 
 Not all sections of the Dashboard are required at all times of an event. For example, prior to the event, when hackers are submitting applications, only the ‘Applications’ section is required. The administrator could disable the other sections. 
 
-If a user attempts to access a section that is disabled with its url, the page will redirect to the Dashboard Home Page. 
+If a user attempts to access a section that is disabled, the page will redirect to the Dashboard Home Page. 
 
 ## Variables
 
