@@ -16,7 +16,7 @@ User facing documentation assumes that you are an organizer who wishes to use da
 4. [Showing you how to update your deployment of dashboard when we release a new version](https://github.com/hackumass/dashboard/wiki/[Users]-Customization#In-the-case-of-updates) (with as little impact to your configuration as possible)
 
 ## Developer facing documentation
-Developer facing documentation assumes that you'd like to contribute changes to the main dashboard repository. In order to do so you will need to be familliar with every part of the user facing experience. As a result this documentaion is mostly the same, but it contains some more details about the implementation of every feature that we have. You'll have to dive deeper than the configuration repository if you're a developer, though you also need to know how it works in order to modify it if necessary.
+Developer facing documentation assumes that you'd like to contribute changes to the main dashboard repository. In order to do so you will need to be familliar with every part of the user facing experience. As a result this documentation is mostly the same, but it contains some more details about the implementation of every feature that we have. You'll have to dive deeper than the configuration repository if you're a developer, though you also need to know how it works in order to modify it if necessary.
 
 ## Both
 We absolutely encourage you to be both a user and developer of dashboard. However for your own sanity it's probably best that you keep the two projects isolated on your machine and that you don't develop in your deployed instance. This will save you a lot of headache in dealing with the git submodules. If you're a submodule god and feel that you can manage, we won't stop you though :)
