@@ -5,7 +5,7 @@
 # Welcome to the Dashboard Wiki!
 Hi there! If you're reading this then that means you're interested in either using dashboard for your event, or contributing to the development of dashboard. Awesome! Thank you so much for your trust and support.
 
-So let's get right into the weeds shall we? This wiki is going to be the central and only source for documentation on dashbaord. For the sake of everyone's sanity we're going to be splitting all of the documentation into two sections.
+So let's get right into the weeds shall we? This wiki is going to be the central and only source for documentation on dashboard. For the sake of everyone's sanity we're going to be splitting all of the documentation into two sections.
 
 ## User facing documentation
 User facing documentation assumes that you are an organizer who wishes to use dashboard at your own event. This documentation will focus on the following items.
@@ -13,7 +13,7 @@ User facing documentation assumes that you are an organizer who wishes to use da
 1. [Setting up your own version of dashboard locally to test & preview changes](https://github.com/hackumass/dashboard/wiki/Getting-Started)
 2. [Forking and modifying the configuration repository in order to customize dashboard for your own event](https://github.com/hackumass/dashboard/wiki/[Users]-Customization)
 3. [Deploying dashboard to a production environment for your event](https://github.com/hackumass/dashboard/wiki/[Users]-Deployment)
-4. [Showing you how to update your deployment of dashboard when we release a new version](https://github.com/hackumass/dashboard/wiki/[Users]-Customizing#In-the-case-of-updates) (with as little impact to your configuration as possible)
+4. [Showing you how to update your deployment of dashboard when we release a new version](https://github.com/hackumass/dashboard/wiki/[Users]-Customization#In-the-case-of-updates) (with as little impact to your configuration as possible)
 
 ## Developer facing documentation
 Developer facing documentation assumes that you'd like to contribute changes to the main dashboard repository. In order to do so you will need to be familliar with every part of the user facing experience. As a result this documentaion is mostly the same, but it contains some more details about the implementation of every feature that we have. You'll have to dive deeper than the configuration repository if you're a developer, though you also need to know how it works in order to modify it if necessary.
