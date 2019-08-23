@@ -2,7 +2,7 @@
 For hardware checkout, we have a bunch of ``hardware items`` in our system that we want to checkout to our ``users``. In order to do this, we created a new model called ``hardware checkout`` which basically creates an object that ties a ``user`` to a specific ``hardware item``. See relational database below
 
 ## Relational Database Sketch
-![](http://i.imgur.com/nObXl1B.png)
+![](https://i.imgur.com/nObXl1B.png)
 
 ## Model 
 There are two models in the hardware registration system. One is the ``hardware item`` and the other one is the ``hardware_checkout``.

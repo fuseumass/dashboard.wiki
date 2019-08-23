@@ -29,4 +29,4 @@ If a user attempts to access a section that is disabled, the page will redirect 
 
 Users of type ‘admin’ have a sub-tab ‘Feature Flags’ under the ‘Admin’ tab. Here, they can enable and disable features. 
 
-https://dashboard.hackumass.com/feature_flags
+![](images/feature_flags.png)

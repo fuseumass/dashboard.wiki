@@ -22,22 +22,22 @@ Making a pull request is straightforward.
 ## First
 Go to the repository that you're pushing your code to. and click the "Compare and Pull Request Button". (See image below)
 
-![](http://i.imgur.com/DXINb17.jpg)
+![](https://i.imgur.com/DXINb17.jpg)
 
 ## Then 
 Write a description and title to the pull request and click on "Create Pull Request".(See image below)
 
-![](http://i.imgur.com/UBqBSRR.jpg)
+![](https://i.imgur.com/UBqBSRR.jpg)
 
 ## Then Again 
 Your pull request must be approved by another person (probably me). (See image below)
 
-![](http://i.imgur.com/hZj44Jz.png)
+![](https://i.imgur.com/hZj44Jz.png)
 
 ## Finally
 After I review your pull request, I'll merge your branch to the master branch and that's it.
 
-![](http://i.imgur.com/bU547RB.png)
+![](https://i.imgur.com/bU547RB.png)
 ***
 
 ## In Summary

@@ -1,19 +1,41 @@
-So you're taking a look at Dashboard -- we're glad to have your interest! We want to make it as simple as possible to get started, so feel free to contact us at [tech@hackumass.com](tech@hackumass.com) if you have any questions!
+This page is going to be long. It's split up into multiple sections. Some of which are for users, some for developers, and some for both. Please try to bear with us as you're going through the instructions. We promise it's not as overwhelming as it seems!
 
 ## Dependencies
 We use both Docker and Bundler to provide consistent performance between machines during development, however you will only need to download Docker. (Bundler and all other Rails dependencies are installed inside the Docker container.) Start by downloading the latest version of Docker on your machine (Windows, Mac, or Linux).
 
 Docker Desktop: https://www.docker.com/products/docker-desktop
 
-## Setting up HackUMass Dashboard
+**The next section is different for users and developers. Please follow the correct instructions!!!**
+
+## [Users] Downloading the dashboard repo
+First we are going to ask that you please clone the main dashboard repository. You can do that by running `git clone https://github.com/hackumass/dashboard.git`
+
+Next please create a fork of the `redpandahacks-config` repository. You can do this by clicking the "fork" button at the top right hand corner of [this](https://github.com/hackumass/redpandahacks-config) page.
+
+Open the `.gitmodules` file from the Dashboard repo that you've cloned. It should look something like this:
+```
+[submodule "hackathon-config"]
+    path = hackathon-config
+    url = https://github.com/hackumass/redpandahacks-config
+```
+Inside this file, please replace the url with your url to the forked config repo. It should look something like this `https://github.com/your-username/yourhackathon-config`. Save this file.
+
+Now you'll want to open a terminal and navigate to the folder containing the dashboard folder. Here, you'll want to run the following command `git submodule update --init --remote`.
+
+Now the `hackathon-config` folder is a submodule that tracks the github repository you created for your fork.
+Once you've got the repo downloaded and you have verified that the `hackathon-config` folder contains files. Please proceed to [building and running the docker container](#building-and-running-the-docker-container).
+
+## [Developers] Downloading the dashboard repo
 In order to allow for custom configuration, Dashboard uses git submodules. In order to properly install these, head to your terminal and ``cd`` into the directory that you wish to download the project to. Then clone the repo by typing: 
 
 ```
 git clone --recursive https://github.com/hackumass/hackathon-dashboard.git && 
-git submodule update --init --recursive
+git submodule update --init --remote
 ```
 
-This will initialize the submodule for configuration, which by default is https://github.com/hackumass/redpandahacks-config. Take a look at that repository to get an idea of the customization potential of Dashboard.
+This will initialize the submodule for configuration, which by default is [https://github.com/hackumass/redpandahacks-config](https://github.com/hackumass/redpandahacks-config). It's very important that if you are developing new feature for dashboard that you use the redpandahacks configuration repository. This will ensure that when you make a pull request you aren't inadvertently changing the default configuration repository.
+
+Once you've got the repo downloaded and you have verified that the `hackathon-config` folder contains files. Please proceed to [building and running the docker container](#building-and-running-the-docker-container).
 
 ## Building and running the docker container
 For local testing and development, we have written tooling around Docker to make this simple. 
@@ -58,6 +80,6 @@ Dashboard uses a concept known as ***feature flags*** to enable/disable function
 
 Once you're logged in, make sure to go to the admin tab and enable whichever features you want to test. If you're just starting out with testing Dashboard, then you probably want to enable the Event Applications feature flag so you can create a participant account and apply!
 
-![](https://i.imgur.com/GlvMdFD.png)
+![](images/feature_flags.png)
 
-Since the admin-facing interface is not reflective of the interface which participants and mentors see, you should next register as a participant. Go to `http://localhost:3000` again while logged out of the admin account and hit Register. You should be automatically logged in after you create an account, and if event applications are enabled then you can begin from there.
+Since the admin-facing interface is not reflective of the interface which participants and mentors see, you should next register as a participant. Go to [`http://localhost:3000`](http://localhost:3000) again while logged out of the admin account and hit Register. You should be automatically logged in after you create an account, and if event applications are enabled then you can begin from there.
