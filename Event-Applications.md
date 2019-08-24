@@ -1,4 +1,3 @@
-# Event Applications
 ## Summary
 The registration component was created so that applicants have a way to apply to the HackUMass event, while organizers have a way to easily accept, deny, waitlist, or flag applications.
 
