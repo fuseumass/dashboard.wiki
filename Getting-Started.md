@@ -20,6 +20,14 @@ Open the `.gitmodules` file from the Dashboard repo that you've cloned. It shoul
 ```
 Inside this file, please replace the url with your url to the forked config repo. It should look something like this `https://github.com/your-username/yourhackathon-config`. Save this file.
 
+Next, you should look in your `.git/config` file for the checked-out Dashboard repo. If the file contains this...
+```
+[submodule "hackathon-config"]
+        active = true
+        url = https://github.com/hackumass/redpandahacks-config
+```
+...then you should update this URL as well.
+
 Now you'll want to open a terminal and navigate to the folder containing the dashboard folder. Here, you'll want to run the following command `git submodule update --init --remote`.
 
 Now the `hackathon-config` folder is a submodule that tracks the github repository you created for your fork.
