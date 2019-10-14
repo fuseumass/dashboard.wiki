@@ -28,7 +28,13 @@ Next, you should look in your `.git/config` file for the checked-out Dashboard r
 ```
 ...then you should update this URL as well.
 
-Now you'll want to open a terminal and navigate to the folder containing the dashboard folder. Here, you'll want to run the following command `git submodule update --init --remote`.
+Now you'll want to open a terminal and navigate to the folder containing the dashboard folder. Here, you'll want to run the following commands:
+
+```bash
+rm -rf hackathon-config
+git submodule sync
+git submodule update --init --remote
+```
 
 Now the `hackathon-config` folder is a submodule that tracks the github repository you created for your fork.
 Once you've got the repo downloaded and you have verified that the `hackathon-config` folder contains files. Please proceed to [building and running the docker container](#building-and-running-the-docker-container).
