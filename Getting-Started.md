@@ -5,6 +5,8 @@ We use both Docker and Bundler to provide consistent performance between machine
 
 Docker Desktop: https://www.docker.com/products/docker-desktop
 
+If you are using Windows and do not have Windows 10 Pro, please instead use Docker Toolbox: https://docs.docker.com/toolbox/toolbox_install_windows/
+
 **The next section is different for users and developers. Please follow the correct instructions!!!**
 
 ## [Users] Downloading the dashboard repo
