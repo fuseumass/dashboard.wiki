@@ -33,7 +33,7 @@ Now you'll want to open a terminal and navigate to the folder containing the das
 ```bash
 rm -rf hackathon-config
 git submodule sync
-git submodule update --init --remote
+git submodule update --init --recursive --remote
 ```
 
 Now the `hackathon-config` folder is a submodule that tracks the github repository you created for your fork.
