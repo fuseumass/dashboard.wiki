@@ -8,15 +8,15 @@ Docker Desktop: https://www.docker.com/products/docker-desktop
 **The next section is different for users and developers. Please follow the correct instructions!!!**
 
 ## [Users] Downloading the dashboard repo
-First we are going to ask that you please clone the main dashboard repository. You can do that by running `git clone https://github.com/hackumass/dashboard.git`
+First we are going to ask that you please clone the main dashboard repository. You can do that by running `git clone https://github.com/fuseumass/dashboard.git`
 
-Next please create a fork of the `redpandahacks-config` repository. You can do this by clicking the "fork" button at the top right hand corner of [this](https://github.com/hackumass/redpandahacks-config) page.
+Next please create a fork of the `redpandahacks-config` repository. You can do this by clicking the "fork" button at the top right hand corner of [this](https://github.com/fuseumass/redpandahacks-config) page.
 
 Open the `.gitmodules` file from the Dashboard repo that you've cloned. It should look something like this:
 ```
 [submodule "hackathon-config"]
     path = hackathon-config
-    url = https://github.com/hackumass/redpandahacks-config
+    url = https://github.com/fuseumass/redpandahacks-config
 ```
 Inside this file, please replace the url with your url to the forked config repo. It should look something like this `https://github.com/your-username/yourhackathon-config`. Save this file.
 
@@ -24,7 +24,7 @@ Next, you should look in your `.git/config` file for the checked-out Dashboard r
 ```
 [submodule "hackathon-config"]
         active = true
-        url = https://github.com/hackumass/redpandahacks-config
+        url = https://github.com/fuseumass/redpandahacks-config
 ```
 ...then you should update this URL as well.
 
@@ -43,11 +43,11 @@ Once you've got the repo downloaded and you have verified that the `hackathon-co
 In order to allow for custom configuration, Dashboard uses git submodules. In order to properly install these, head to your terminal and ``cd`` into the directory that you wish to download the project to. Then clone the repo by typing: 
 
 ```
-git clone --recursive https://github.com/hackumass/hackathon-dashboard.git && 
+git clone --recursive https://github.com/fuseumass/dashboard.git && 
 git submodule update --init --remote
 ```
 
-This will initialize the submodule for configuration, which by default is [https://github.com/hackumass/redpandahacks-config](https://github.com/hackumass/redpandahacks-config). It's very important that if you are developing new feature for dashboard that you use the redpandahacks configuration repository. This will ensure that when you make a pull request you aren't inadvertently changing the default configuration repository.
+This will initialize the submodule for configuration, which by default is [https://github.com/fuseumass/redpandahacks-config](https://github.com/fuseumass/redpandahacks-config). It's very important that if you are developing new feature for dashboard that you use the redpandahacks configuration repository. This will ensure that when you make a pull request you aren't inadvertently changing the default configuration repository.
 
 Once you've got the repo downloaded and you have verified that the `hackathon-config` folder contains files. Please proceed to [building and running the docker container](#building-and-running-the-docker-container).
 
