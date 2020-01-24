@@ -45,8 +45,7 @@ Once you've got the repo downloaded and you have verified that the `hackathon-co
 In order to allow for custom configuration, Dashboard uses git submodules. In order to properly install these, head to your terminal and ``cd`` into the directory that you wish to download the project to. Then clone the repo by typing: 
 
 ```
-git clone --recursive https://github.com/fuseumass/dashboard.git && 
-git submodule update --init --remote
+git clone --recursive https://github.com/fuseumass/dashboard.git && git submodule update --init --remote
 ```
 
 This will initialize the submodule for configuration, which by default is [https://github.com/fuseumass/redpandahacks-config](https://github.com/fuseumass/redpandahacks-config). It's very important that if you are developing new feature for dashboard that you use the redpandahacks configuration repository. This will ensure that when you make a pull request you aren't inadvertently changing the default configuration repository.
