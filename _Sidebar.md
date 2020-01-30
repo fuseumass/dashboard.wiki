@@ -3,6 +3,7 @@
 2. [Getting Started](https://github.com/fuseumass/dashboard/wiki/Getting-Started)
 3. [Customization](https://github.com/fuseumass/dashboard/wiki/[Users]-Customization)
 4. [Deployment](https://github.com/fuseumass/dashboard/wiki/[Users]-Deployment)
+5. [Slack Integration Setup](https://github.com/fuseumass/dashboard/wiki/Slack-Integration-Setup)
 
 ## Developers start here
 1. [Home](https://github.com/fuseumass/dashboard/wiki/Home)
