@@ -38,6 +38,11 @@ git submodule sync
 git submodule update --init --recursive --remote
 ```
 
+Double check that Git has updated the configuration repo properly by seeing whether any of the files in the `hackathon-config` folder were updated with those from the `yourhackathon-config` repo. If it still shows up as redpandahacks, try this to bypass the flawed behavior of the git submodule update command above:
+ - `rm -rf hackathon-config`
+ - `git clone https://github.com/your-username/yourhackathon-config hackathon-config`
+
+
 Now the `hackathon-config` folder is a submodule that tracks the github repository you created for your fork.
 Once you've got the repo downloaded and you have verified that the `hackathon-config` folder contains files. Please proceed to [building and running the docker container](#building-and-running-the-docker-container).
 
