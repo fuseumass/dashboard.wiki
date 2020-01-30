@@ -129,3 +129,14 @@ Create a new Dashboard user. You don't have to apply to the event, you just need
 Once you've finished creating your Slack account, you should see a message from your bot. If this message was sent, then the Dashboard-Slack integration has been completed successfully!
 
 <img src=https://i.imgur.com/1sbFG80.png width=600 />
+
+# Reassociating Users
+The way the Slack integration as described above works is that Slack sends a HTTP message to Dashboard with a user's details whenever they join the workspace. Dashboard then takes the user's email and associates the Slack user ID with it in the users table. However, for currently unknown reasons, this transiently fails. 
+
+<img src=https://i.imgur.com/qdNTXxk.png width=600 />
+
+In order to resolve this, a user can press the "I already joined" button when in Dashboard prompted to join the Slack workspace before they are able to access portions of the app. 
+
+As an administrator, you can go to the "Admin > Slack Integration" section and force a reassociation of all Slack workspace users with Dashboard users. This should resolve any issues with users' Slack accounts and Dashboard accounts not being linked with each other, as long as *all of your participants use the same email for their Slack account as they did on Dashboard* (they are prompted to do so when joining the Slack).
+
+<img src=https://i.imgur.com/mGguNhL.png width=800 />
