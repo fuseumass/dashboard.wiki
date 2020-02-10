@@ -1,0 +1,7 @@
+* [HackUMass IV](https://hackumass.com)
+* [HackUMass V](https://hackumass.com)
+* [HackUMass VI](https://hackumass.com)
+* [HackHer413 2019](https://hackher413.com)
+* [HackUMass VII](https://hackumass.com)
+* [Tech Together Boston 2020](https://boston.techtogether.io)
+* [HackHer413 2020](https://hackher413.com)
