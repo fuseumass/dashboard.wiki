@@ -4,6 +4,7 @@
 3. [Customization](https://github.com/fuseumass/dashboard/wiki/[Users]-Customization)
 4. [Deployment](https://github.com/fuseumass/dashboard/wiki/[Users]-Deployment)
 5. [Slack Integration Setup](https://github.com/fuseumass/dashboard/wiki/Slack-Integration-Setup)
+6. [Events Using Dashboard](https://github.com/fuseumass/dashboard/wiki/Events-using-Dashboard)
 
 ## Developers start here
 1. [Home](https://github.com/fuseumass/dashboard/wiki/Home)
