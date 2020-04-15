@@ -68,8 +68,7 @@ Next go to heroku and fill out the following config vars: `AZURE_CONTAINER_NAME`
 Now you should be able to upload files to dashboard. Enable the event application, create a participant account and give the application a try! You should see the files show up in the Azure container from where you can download them.
 
 ## Slack
-The slack integration as it's currently implemented relies on API calls deprectated by Slack. We will be fixing this ASAP.
-
+For information on setting up the Slack integration, please see: https://github.com/fuseumass/dashboard/wiki/Slack-Integration-Setup 
 ## Costs
 All told you shouldn't be paying very much for hosting all of this stuff. Here's a breakdown of the pricing for what we've configured above.
 
