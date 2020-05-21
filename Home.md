@@ -25,10 +25,5 @@ Here, you can learn about specifics of how Dashboard can be used throughout the 
 
 Finally, this section will provide technical information on the Dashboard platform and guidelines for contributing. We absolutely encourage you to be both a user and developer of dashboard. However for your own sanity it's probably best that you keep the two projects isolated on your machine and that you don't develop in your deployed instance. This will save you a lot of headache in dealing with the git submodules. If you're a submodule god and feel that you can manage, we won't stop you though :)
 
-
-## User facing documentation
-User facing documentation assumes that you are an organizer who wishes to use dashboard at your own event. This documentation will focus on the following items.
-
-
 ## Thank you!
 Thanks for choosing dashboard run your event. We hope it'll be as beneficial to you as it has been to us.
