@@ -16,16 +16,16 @@
 <br />
 
 # Dashboard Features
-0. [Feature Overview](https://github.com/fuseumass/dashboard/wiki/Feature-Overview)
-1. [Event Applications](https://github.com/fuseumass/dashboard/wiki/Event-Applications)
-2. [Schedule](https://github.com/fuseumass/dashboard/wiki/Schedule)
-3. [Check-In](https://github.com/fuseumass/dashboard/wiki/Check-In)
-4. [Mentorship Requests](https://github.com/fuseumass/dashboard/wiki/Mentorship-Requests)
-5. [Hardware Checkout](https://github.com/fuseumass/dashboard/wiki/Hardware-Checkout)
-7. [Projects](https://github.com/fuseumass/dashboard/wiki/Projects)
-6. [Judging](https://github.com/fuseumass/dashboard/wiki/Judging)
-7. [Prizes](https://github.com/fuseumass/dashboard/wiki/Prizes)
-5. [Users & Auth](https://github.com/fuseumass/dashboard/wiki/User-and-Authentication)
+- [Feature Overview](https://github.com/fuseumass/dashboard/wiki/Feature-Overview)
+- [Event Applications](https://github.com/fuseumass/dashboard/wiki/Event-Applications)
+- [Schedule](https://github.com/fuseumass/dashboard/wiki/Schedule)
+- [Check-In](https://github.com/fuseumass/dashboard/wiki/Check-In)
+- [Mentorship Requests](https://github.com/fuseumass/dashboard/wiki/Mentorship-Requests)
+- [Hardware Checkout](https://github.com/fuseumass/dashboard/wiki/Hardware-Checkout)
+- [Projects](https://github.com/fuseumass/dashboard/wiki/Projects)
+- [Judging](https://github.com/fuseumass/dashboard/wiki/Judging)
+- [Prizes](https://github.com/fuseumass/dashboard/wiki/Prizes)
+- [Users & Auth](https://github.com/fuseumass/dashboard/wiki/User-and-Authentication)
 
 <br />
 
