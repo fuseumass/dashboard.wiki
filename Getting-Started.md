@@ -1,53 +1,27 @@
-This page is going to be long. It's split up into multiple sections. Some of which are for users, some for developers, and some for both. Please try to bear with us as you're going through the instructions. We promise it's not as overwhelming as it seems!
+## Installing Dependencies
+We use both Docker and Bundler to provide consistent performance between machines during development, however you will only need to download Docker since Bundler and all other Rails dependencies are installed inside the Docker container automatically.
 
-## Dependencies
-We use both Docker and Bundler to provide consistent performance between machines during development, however you will only need to download Docker. (Bundler and all other Rails dependencies are installed inside the Docker container.) Start by downloading the latest version of Docker on your machine (Windows, Mac, or Linux).
+Start by downloading the latest version of Docker on your machine (Windows, Mac, or Linux).
 
-Docker Desktop: https://www.docker.com/products/docker-desktop
+### Windows 10 Pro, Linux, Mac
+**Docker Desktop**: https://www.docker.com/products/docker-desktop
 
-If you are using Windows and do not have Windows 10 Pro, please instead use Docker Toolbox: https://docs.docker.com/toolbox/toolbox_install_windows/
+### Windows 10 Home
+Please use Docker Toolbox on Windows 10 Home since it doesn't support Docker Desktop.
 
-**The next section is different for users and developers. Please follow the correct instructions!!!**
+**Docker Toolbox**: https://docs.docker.com/toolbox/toolbox_install_windows/
 
-## [Users] Downloading the dashboard repo
-First we are going to ask that you please clone the main dashboard repository. You can do that by running `git clone https://github.com/fuseumass/dashboard.git`
+<br/>
 
-Next please create a fork of the `redpandahacks-config` repository. You can do this by clicking the "fork" button at the top right hand corner of [this](https://github.com/fuseumass/redpandahacks-config) page.
+## Step 1: Downloading the Dashboard Repository
 
-Open the `.gitmodules` file from the Dashboard repo that you've cloned. It should look something like this:
-```
-[submodule "hackathon-config"]
-    path = hackathon-config
-    url = https://github.com/fuseumass/redpandahacks-config
-```
-Inside this file, please replace the url with your url to the forked config repo. It should look something like this `https://github.com/your-username/yourhackathon-config`. Save this file.
+You have two options when setting up Dashboard for the first time: either use the default Dashboard configuration submodule or create your own. If you are only looking at the features of Dashboard, you can save a lot of time by using the default configuration. However, if you are a hackathon organizer and would like to make changes to Dashboard's configuration, you should follow the steps to create a custom configuration submodule. Follow either Option 1 or Option 2 below (but not both!).
 
-Next, you should look in your `.git/config` file for the checked-out Dashboard repo. If the file contains this...
-```
-[submodule "hackathon-config"]
-        active = true
-        url = https://github.com/fuseumass/redpandahacks-config
-```
-...then you should update this URL as well.
+### Step 1, Option 1: Use the default submodule (easier)
 
-Now you'll want to open a terminal and navigate to the folder containing the dashboard folder. Here, you'll want to run the following commands:
+Note that if you follow these steps to use the default submodule, you can't modify the configuration and it will be locked onto the default values. You should use this option if you are just looking to explore Dashboard without changing the appearance or options or developing new features.
 
-```bash
-rm -rf hackathon-config
-git submodule sync
-git submodule update --init --recursive --remote
-```
-
-Double check that Git has updated the configuration repo properly by seeing whether any of the files in the `hackathon-config` folder were updated with those from the `yourhackathon-config` repo. If it still shows up as redpandahacks, try this to bypass the flawed behavior of the git submodule update command above:
- - `rm -rf hackathon-config`
- - `git clone https://github.com/your-username/yourhackathon-config hackathon-config`
-
-
-Now the `hackathon-config` folder is a submodule that tracks the github repository you created for your fork.
-Once you've got the repo downloaded and you have verified that the `hackathon-config` folder contains files. Please proceed to [building and running the docker container](#building-and-running-the-docker-container).
-
-## [Developers] Downloading the dashboard repo
-In order to allow for custom configuration, Dashboard uses git submodules. In order to properly install these, head to your terminal and ``cd`` into the directory that you wish to download the project to. Then clone the repo by typing: 
+With this option, you must download the main Dashboard repository and its default configuration from Github. Navigate to the folder you would like the repository to be in in your terminal, and then running the following command:
 
 ```
 git clone --recursive https://github.com/fuseumass/dashboard.git && git submodule update --init --remote
@@ -55,10 +29,67 @@ git clone --recursive https://github.com/fuseumass/dashboard.git && git submodul
 
 This will initialize the submodule for configuration, which by default is [https://github.com/fuseumass/redpandahacks-config](https://github.com/fuseumass/redpandahacks-config). It's very important that if you are developing new feature for dashboard that you use the redpandahacks configuration repository. This will ensure that when you make a pull request you aren't inadvertently changing the default configuration repository.
 
-Once you've got the repo downloaded and you have verified that the `hackathon-config` folder contains files. Please proceed to [building and running the docker container](#building-and-running-the-docker-container).
+When you've completed this step, please proceed to Step 2.
 
-## Building and running the docker container
-For local testing and development, we have written tooling around Docker to make this simple. 
+<br/>
+
+### Step 1, Option 2: Create your own submodule (harder)
+To start, you must download the main Dashboard repository from Github. Navigate to the folder you would like the repository to be in in your terminal, and then running the following command:
+
+`git clone https://github.com/fuseumass/dashboard.git`
+
+Next you will create a fork of the `redpandahacks-config` repository so that you can customize Dashboard to your event. Navigate to [this example submodule repository](https://github.com/fuseumass/redpandahacks-config) and create a fork by clicking the `Fork` button on the top right-hand side of the page. You should name this fork something like `YourHackathonName-config` to distinguish it from the example repository.
+
+![Fork Icon](images/submodule_fork_icon.png)
+
+With this configured, you can now link the `YourHackathonName-config` submodule to your local Dashboard instance. Open the `.gitmodules` file in your local Dashboard repository that you created. The `.gitmodules` file should look something like this:
+```
+[submodule "hackathon-config"]
+    path = hackathon-config
+    url = https://github.com/fuseumass/redpandahacks-config
+```
+Inside this file, replace the `url = ` parameter with your new forked submodule. When you've done this, your `.gitmodules` file should look something like this:
+```
+[submodule "hackathon-config"]
+    path = hackathon-config
+    url = https://github.com/yourgithubusername/YourHackathonName-config
+```
+
+
+Next, you should open the `.git/config` file in your local Dashboard repository. If the file contains this...
+```
+[submodule "hackathon-config"]
+        active = true
+        url = https://github.com/fuseumass/redpandahacks-config
+```
+...then you should update this `url = ` field as well.
+
+
+In the terminal, ensure that you are in the dashboard folder and then run the following commands:
+
+```bash
+rm -rf hackathon-config
+git submodule sync
+git submodule update --init --recursive --remote
+```
+
+Double check that Git has updated the configuration submodule properly by seeing whether any of the files in the `hackathon-config` folder were updated with those from the `YourHackathonName-config` repo. If it still shows up as the default RedPandaHacks, you should try the following commands to bypass the flawed behavior of the git submodule update command above:
+```bash
+rm -rf hackathon-config
+git clone https://github.com/yourgithubusername/YourHackathonName-config hackathon-config
+```
+
+Now the `hackathon-config` folder is a submodule that tracks the Github repository you created for your fork.
+Once you've verified that the `hackathon-config` folder contains the correct files, proceed to Step 2.
+
+<br />
+<br />
+
+## Step 2: Building and Running the Docker Container
+For running Dashboard locally and for cross-platform development, we have written tooling around Docker to make this simple and to avoid the challenges of using Rails on different operating systems.
+
+**NOTE: This section is out of date, and will be updated soon with the new Docker information.**
+
 We provide these helper shell/bash scripts:
 
 ```./docker_build.sh``` or ```./docker_build.bat``` will build the Docker container. You only need to do this once, or whenever dependencies are changed in the repository.
@@ -71,7 +102,9 @@ should install all of the dependencies on a docker image and then runs a rails s
 
 **Note:** The database is filled in with dummy data and a fake admin account is auto-created whenever a database file isn't found. This behavior can be changed in the `./docker_set_up.sh` file.
 
-## Running the server
+## Step 3: Running the Rails Server
+
+**NOTE: This section is out of date, and will be updated soon with the new Docker information.**
 
 Once you've built the docker container with `docker_build` and started it with `docker_run`, you can go to ``http://localhost:3000/`` in your browser view the login screen. 
 
@@ -89,17 +122,21 @@ Now you can login as an admin with these automatically generated credentials: <b
 Email: ``admin@email.com``<br/>
 Password: ``testpass``
 
-Dashboard uses a concept known as ***feature flags*** to enable/disable functionality. This allows you to, for example, hide the hardware checkout or mentorship components before the day of the event from participants. Here is the current list of feature flags (all default to disabled):
- * Mentorship Requests
- * Hardware Requests
- * Projects
- * Check-Ins
- * Prizes
- * Schedules
- * Applications
 
-Once you're logged in, make sure to go to the admin tab and enable whichever features you want to test. If you're just starting out with testing Dashboard, then you probably want to enable the Event Applications feature flag so you can create a participant account and apply!
+Since the admin-facing interface is not reflective of the interface which participants and mentors see, you should next register as a participant. Go to [`http://localhost:3000`](http://localhost:3000) while logged out of the admin account (or open a new Incognito windows) and hit Register. You should be automatically logged in after you create an account, and if event applications are enabled then you can begin from there.
 
-![](images/feature_flags.png)
+<br />
+<br />
 
-Since the admin-facing interface is not reflective of the interface which participants and mentors see, you should next register as a participant. Go to [`http://localhost:3000`](http://localhost:3000) again while logged out of the admin account and hit Register. You should be automatically logged in after you create an account, and if event applications are enabled then you can begin from there.
+Congratulations! You now have a functional local version of Dashboard. From here, you can do the following things:
+
+<br/>
+
+Deploy your local version of dashboard to a hosting service:
+- [Deployment](https://github.com/fuseumass/dashboard/wiki/Deployment)
+
+Get familiar with the features provided in Dashboard:
+- [Dashboard Feature Overview](https://github.com/fuseumass/dashboard/wiki/Feature-Overview)
+
+Learn how to configure Dashboard and how to use the software:
+- [Administration Overview](https://github.com/fuseumass/dashboard/wiki/Administration-Overview)

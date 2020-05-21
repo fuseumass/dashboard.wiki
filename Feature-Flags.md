@@ -1,3 +1,19 @@
+# Dashboard Administration: Feature Flags
+
+## Overview:
+
+Dashboard uses a concept known as ***feature flags*** to enable/disable functionality. This allows you to, for example, hide the hardware checkout or mentorship components before the day of the event from participants. Here is the current list of feature flags (all default to disabled):
+ * Mentorship Requests
+ * Hardware Requests
+ * Projects
+ * Check-Ins
+ * Prizes
+ * Schedules
+ * Applications
+
+Once you're logged in, make sure to go to the admin tab and enable whichever features you want to test. If you're just starting out with testing Dashboard, then you probably want to enable the Event Applications feature flag so you can create a participant account and apply!
+
+
 ## Reasoning
 
 A feature flag is used to enable or disable a feature during run time. This technique allows the administrators to hide certain sections of the application so that they do not appear in the user interface. 
