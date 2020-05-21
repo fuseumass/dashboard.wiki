@@ -6,7 +6,7 @@ Before you do any changes or even write any code, make sure to make a new branch
 This command will create a new branch called `ui_overhaul_in_mentorship_page`.
 
 # Step 2: Make changes
-Once you created a new branch go ahead and make all the changes you need, this is perhaps the easiest part of it all.
+Once you created a new branch go ahead and make all the changes you need, this is perhaps the easiest part of it all (/s).
 
 # Step 3: Push your new branch to github
 After you make all your changes and commit then to you new branch. Upload this branch to GitHub by typing something like this on your cmd.
@@ -25,20 +25,20 @@ Go to the repository that you're pushing your code to. and click the "Compare an
 ![](https://i.imgur.com/DXINb17.jpg)
 
 ## Then 
-Write a description and title to the pull request and click on "Create Pull Request".(See image below)
+Write a description and title to the pull request and click on "Create Pull Request". (See image below)
 
 ![](https://i.imgur.com/UBqBSRR.jpg)
 
 ## Then Again 
-Your pull request must be approved by another person (probably me). (See image below)
+After creating the pull request, a member of the HackUMass Tech Team will review it and leave feedback. (See image below)
 
 ![](https://i.imgur.com/hZj44Jz.png)
 
 ## Finally
-After I review your pull request, I'll merge your branch to the master branch and that's it.
+After your pull request has been reviewed, there are two possible outcomes. Either the reviewer will leave feedback for you to address before merging, or it will be approved and your branch will be merged into the master branch!
 
 ![](https://i.imgur.com/bU547RB.png)
 ***
 
 ## In Summary
-Nobody ever said collaboration was going to be easy. It sucks to have to do all these different steps to push code to github, but it helps us be accountable for our code and it helps us become better programmers. Also **FOLLOWING THIS METHOD IS MANDATORY!** you will no longer be able to just push to the master branch without supervision. As this project gets bigger and bigger we need to get more organized and this is one step closer to that.
+Collaboration with code online can be tricky to do well. It might be challenging to follow this process initially, but it helps us be accountable for our code and it helps us become better programmers. While you may have other preferred methods of conducting code review, the HackUMass Tech Team kindly asks you to use this procedure to streamline the process for everyone. Happy coding!
