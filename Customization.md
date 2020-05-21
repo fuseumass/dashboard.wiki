@@ -14,13 +14,3 @@ At this point you'll probably want to edit the hackathon config to suit your nee
 At this point if you ever find that your submodules are messed up in any way. You can always just delete your local dashboard repository and run through the steps in [getting started](https://github.com/hackumass/dashboard/wiki/Getting-Started#[Users]-Downloading-the-dashboard-repo) again. Since your changes to the configuration repo are already pushed to the remote, you won't lose them.
 
 Remember that you're never comitting anything to your local dashboard repo. Only to the submodule that you've forked. It's okay to have untracked changes in the dashboard repo. As long as you've committed & pushed everything in the submodule, you will be in perfect shape!
-
-## In the case of updates
-In the case of updates to the main dashbaord repo. You can pull them into your local copy by simply running `git stash && git pull origin master && git stash pop` from within your local dashboard folder. This method will _never_ have any conflicts because you should never be committing anything to the dashboard repo. Enjoy seamless updates that you can integrate as soon as we release them :)
-
-In the case of updates to dashboard that also require updates to the config repo (we'll try to avoid this as much as possible!). We will communicate this change in the release notes and you will have to deal with a merge conflict. Simply keep as much of your copy as you can while also integrating the changes we've made.
-
-In this situation you'll have to do the following from within your `hackathon-config` folder.
-1. `git add remote upstream https://github.com/hackumass/redpandahacks-config.git`
-2. `git pull upstream master`
-3. Deal with the merge conflicts! Keep your content and our formatting and you should be good to go :)
