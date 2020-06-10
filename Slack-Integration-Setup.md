@@ -1,103 +1,118 @@
-# Creating the Slack Bot
-First, create a public Slack workspace for your desired hackathon.
+# Administration: Slack Integration 
 
-Then, go to the Workspace settings page and click 'configure apps'.
+## Overview
 
-<img src=https://i.imgur.com/HiP7yEu.png width=400 />
+During a Hackathon, it is important to have an easy and efficient way to stay in contact with the participants. A reliable and easy-to-use tool is Microsoft's Slack, which offers real-time chat, notifications, and channels for hackers at the event to post in.
 
-Then click the sidebar 'Menu' tab that is located on the page. Next, in that sidebar under the account subheader, there will be an option called 'Configure Apps'.
- 
-<img src=https://i.imgur.com/J8iZLSn.png width=400 />
+Dashboard takes this one step further by seamlessly integrating with Slack to manage [Mentorship Requests](https://github.com/fuseumass/dashboard/wiki/Mentorship-Requests), [Hardware Checkouts](https://github.com/fuseumass/dashboard/wiki/Hardware-Checkout), and more. We strongly encourage all events to take advantage of this feature, and will go over the steps to initially set up Dashboard's integration with Slack.
 
-This should take you to a new page. On this page, click the option to 'Build' in the header bar. 
 
-<img src=https://i.imgur.com/0VbTn9b.png width=800 />
+## Creating the Slack Bot
+First, you must create a public Slack workspace for your desired hackathon. If you already have a Slack workspace for the event, you can use that.
 
-Then, click the 'Start Building' button.
+### Process
 
-<img src=https://i.imgur.com/ywhgo50.png width=400 />
+- Go to the Workspace settings page and click 'configure apps'.
 
-On the next page, click the 'Create An App' button.
+<img src=https://i.imgur.com/HiP7yEu.png width=300 />
+
+- Click the sidebar 'Menu' tab that is located on the page. In that sidebar under the `account` subheader, click the option `Configure apps`.
+
+<img src=https://i.imgur.com/J8iZLSn.png width=300 />
+
+- On this new page, select the `Build` button in the top right of the header 
+
+<img src=https://i.imgur.com/0VbTn9b.png width=500 />
+
+- Click the button `Start Building`
+
+<img src=https://i.imgur.com/ywhgo50.png width=300 />
+
+- Click the button `Create an App`
 
 <img src=https://i.imgur.com/YaqdPnU.png width=600 />
 
-On the form, that appears enter an 'App Name' and select the Slack workspace created earlier. 
+- On the form, fill out the following fields:
+    - Set app name to anything (such as `HackathonBot` for example)
+    - Select the Slack workspace for your event. 
 
 <img src=https://i.imgur.com/DOjFU5y.png width=400 />
 
-You will now be at the Slack settings page for this application.
+- You will now be at the Slack settings page for this application...
 
 <img src=https://i.imgur.com/y2Zui6e.png width=600 />
 
-After that, go to 'Settings' > 'Install App'. You'll see a grayed out 'Install App to Workspace' button, scroll down.
+- Go to 'Settings' > 'Install App'. You'll see a grayed out 'Install App to Workspace' button, scroll down.
 
 <img src=https://i.imgur.com/Z7viPpA.png width=600 />
 
-Add the following scopes:
- - chat:write:bot
- - channels:history
- - groups:history
- - groups:read
- - users:read
- - users:read.email
+- Add the following scopes:
+    - chat:write:bot
+    - channels:history
+    - groups:history
+    - groups:read
+    - users:read
+    - users:read.email
 
 <img src=https://i.imgur.com/HHiP0HR.png width=600 />
 
-Now, scroll up on the same page and hit the now-enabled 'Install App to Workspace.'
+- Scroll up on the same page and hit the now-enabled 'Install App to Workspace.'
 
-<img src=https://i.imgur.com/NBMhuft.png width=400 />
+<img src=https://i.imgur.com/NBMhuft.png width=300 />
 
-Hit 'Allow' on the permission request for your Slack workspace.
+- Click `Allow` on the permission request for your Slack workspace.
 
-<img src=https://i.imgur.com/6XNQELY.png width=400 />
+<img src=https://i.imgur.com/6XNQELY.png width=300 />
 
-Back in the Slack app admin interface, go to Bot Users and create a new bot user, with the username and display name which will be visible to your participants in Slack.
+- Navigate back to your Slack app's admin interface.
+    - Navigate to `Bot Users`
+    - Create a new bot user. The username and display name will be visible to all people in your Slack so choose a nice name that is easy to remember!
 
 <img src=https://i.imgur.com/Kdc95Kq.png width=600 />
 
-Reinstall the app to your workspace if necessary.
+- Reinstall the app to your workspace if necessary.
 
 <img src=https://i.imgur.com/XmP9xJl.png width=800 />
 
-Under OAuth and Permissions, set the "Bot User OAuth Access Token" as the "SLACKINTEGRATION_BOT_ACCESS_TOKEN" environment variable for Dashboard.
+- Under OAuth and Permissions, set the "Bot User OAuth Access Token" as the "SLACKINTEGRATION_BOT_ACCESS_TOKEN" environment variable for Dashboard.
 
 *NOTE:* This will begin with `xoxb-`.
 
 <img src=https://i.imgur.com/bE7Dshi.png width=600 />
 
-Under Basic Information -> App Credentials, set the "Verification Token" as the "SLACKINTEGRATION_TOKEN" environment variable for Dashboard.
+- Under Basic Information -> App Credentials, set the "Verification Token" as the "SLACKINTEGRATION_TOKEN" environment variable for Dashboard.
 
 <img src=https://i.imgur.com/MG6PZ84.png width=600 />
 
 ----
 
-Now go back to the regular Slack admin interface for your workspace, not the app you created. There, hit the Invitations tab.
+- Now go back to the regular Slack admin interface for your workspace, not the app you created. There, hit the Invitations tab.
 
 <img src=https://i.imgur.com/Q6dCe1C.png width=300 />
 
-Hit Invite People -> Share Invite Link.
+- Hit Invite People -> Share Invite Link.
 
 <img src=https://i.imgur.com/OJUCDHj.png width=600 />
 
-Uncheck "send me a slackbot message" and, if a link currently exists with an expiration duration that is too short, deactivate it. 
+- Uncheck "send me a slackbot message" and, if a link currently exists with an expiration duration that is too short, deactivate it. 
 
 *NOTE:* If you used this join link anywhere else, it will no longer be valid! It is, however, important to ensure that your invite link doesn't expire before the day of the hackathon.
 
 <img src=https://i.imgur.com/z8eXmVj.png width=400 />
 
-Hit "Get an Invite Link to Share", and select "Never Expires".
+- Hit "Get an Invite Link to Share", and select "Never Expires".
 
 <img src=https://i.imgur.com/iL0JPGj.png width=400 />
 
-Save the generated invite link as the "SLACK_JOIN_URL" Dashboard environment variable.
+- Save the generated invite link as the "SLACK_JOIN_URL" Dashboard environment variable.
 
 ----
 
-If you're using Heroku with Dashboard, the Heroku environment variables should now be set like the following:
+- If you're using Heroku with Dashboard, the Heroku environment variables should now be set like the following:
 
 <img src=https://i.imgur.com/mP9jmZD.png width=1000 />
 
-Update your app with the new configuration variables ("Restart all dynos" in Heroku).
+- Update your app with the new configuration variables ("Restart all dynos" in Heroku).
 
 <img src=https://i.imgur.com/T7ta1jU.png width=300 />
 
