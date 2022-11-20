@@ -36,6 +36,7 @@ Now you'll want to open a terminal and navigate to the folder containing the das
 
 ```bash
 rm -rf hackathon-config
+rm -rf .git/modules/hackathon-config
 git submodule sync
 git submodule update --init --recursive --remote
 ```
