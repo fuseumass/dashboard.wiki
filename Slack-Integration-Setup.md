@@ -67,14 +67,19 @@ First, you must create a public Slack workspace for your desired hackathon. If y
 - Navigate back to your Slack app's admin interface.
     - Navigate to `Bot Users`
     - Create a new bot user. The username and display name will be visible to all people in your Slack so choose a nice name that is easy to remember!
+    - For versions 2023 and above, there aren’t bot users anymore in Slack, so you should be able to skip this step. 
 
 <img src=https://i.imgur.com/Kdc95Kq.png width=600 />
 
-- Reinstall the app to your workspace if necessary.
+- Reinstall the app to your workspace.
 
 <img src=https://i.imgur.com/XmP9xJl.png width=800 />
 
-- Under OAuth and Permissions, set the "Bot User OAuth Access Token" as the "SLACKINTEGRATION_BOT_ACCESS_TOKEN" environment variable for Dashboard.
+- Log into heroku with the appropriate credentials (you may have to ask someone from last year for this). Click on the appropriate dashboard for your hackathon pipeline view. 
+ 
+- Select your hackathon’s production view.
+
+- In the app dashboard, go to Settings and click “Reveal Config Vars”. Over here, you can proceed accordingly and replace the config vars with the created Tokens. For example, under OAuth and Permissions, set the "Bot User OAuth Access Token" as the "SLACKINTEGRATION_BOT_ACCESS_TOKEN" environment variable for Dashboard.
 
 *NOTE:* This will begin with `xoxb-`.
 
@@ -124,7 +129,7 @@ Enable events, and enter the URL "https://[YOUR DASHBOARD URL]/slackintegration/
 
 <img src=https://i.imgur.com/CEXn7Fx.png width=600 />
 
-Under "workspace events", add the "team_join" event and hit Save. This team_join event will be what causes Slack to notify Dashboard that a user joined your workspace, and it is how Dashboard associates a Dashboard user with a Slack user (aka the `slack_id` field on user).
+Under "Subscribe to Events on Behalf of Users", add the "team_join" event and hit Save. This team_join event will be what causes Slack to notify Dashboard that a user joined your workspace, and it is how Dashboard associates a Dashboard user with a Slack user (aka the `slack_id` field on user).
 
 <img src=https://i.imgur.com/5elv6pz.png width=600 />
 
