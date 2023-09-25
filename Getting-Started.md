@@ -98,6 +98,8 @@ Congratulations! You now have a functional local version of Dashboard. From here
 Since the admin-facing interface is not reflective of the interface which participants and mentors see, you should next register as a participant. Go to [`http://localhost:3000`](http://localhost:3000) while logged out of the admin account (or open a new Incognito windows) and hit Register. You should be automatically logged in after you create an account, and if event applications are enabled then you can begin from there.
 
 One of a few things which might have happened if the rails app doesn't immediately work:
+ * If you encounter the following error: `rm: cannot remove 'tmp/pids/server.pid'$'\r': No such file or directory`
+   * If you're a Windows user, it means that [End of Line Sequence](https://www.aleksandrhovhannisyan.com/blog/crlf-vs-lf-normalizing-line-endings-in-git/#crlf-vs-lf-what-are-line-endings-anyway) in `docker\docker_set_up.sh` is in **CRLF**. [You need to change it to **LF**](https://blog.boot.dev/clean-code/line-breaks-vs-code-lf-vs-crlf/#:~:text=If%20you're%20here%20to,has%20the%20correct%20line%20breaks.)
  * You might need to perform a database migration. `./docker_shell.sh rails db:migrate`
  * You might need to sync the feature flags. `./docker_shell.sh rails feature_flags:feature_flags`
  * You might need to re-run the database setup script. `./docker_shell.sh ./docker_set_up.sh`
