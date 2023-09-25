@@ -21,6 +21,8 @@ Open a terminal and run:
 
 Refresh the page. You should be an admin now!
 
+In order to change the domain to which this points to, you must configure an SSL. Follow the instructions under SSL in settings under the heroku app, and either manually or automatically generate a security certificate (preferred). We suggest hosting your website through Clouldflare, which assists manual SSL set up. 
+
 ## Amazon AWS Simple Email Service
 Next we're going to set up an Amazon AWS account to use their [Simple Email Service](https://aws.amazon.com/ses/) (SES). The reason we use SES over heroku's built in `sendgrid` addon is because the emails delivered by Amazon are signed and verfied in such a way that our emails don't go to spam.
 
