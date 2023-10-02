@@ -5,13 +5,10 @@
 
 <br />
 
-# Dashboard Setup
-## Setting up Dashboard locally
+# Dashboard Setup/Deployment
 - [Getting Started](https://github.com/fuseumass/dashboard/wiki/Getting-Started)
 - [Updating Existing Instance](https://github.com/fuseumass/dashboard/wiki/Updating-Dashboard)
-
-## Deploying Dashboard to Heroku
-- [Deployment](https://github.com/fuseumass/dashboard/wiki/Deployment)
+- [Deploying to Heroku](https://github.com/fuseumass/dashboard/wiki/Deployment)
 
 <br />
 
