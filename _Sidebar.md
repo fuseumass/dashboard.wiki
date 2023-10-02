@@ -5,7 +5,7 @@
 
 <br />
 
-# Dashboard Setup/Deployment
+# Dashboard Setup + Deployment
 - [Getting Started](https://github.com/fuseumass/dashboard/wiki/Getting-Started)
 - [Updating Existing Instance](https://github.com/fuseumass/dashboard/wiki/Updating-Dashboard)
 - [Deploying to Heroku](https://github.com/fuseumass/dashboard/wiki/Deployment)
