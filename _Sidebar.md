@@ -5,14 +5,14 @@
 
 <br />
 
-# Dashboard Setup + Deployment
+# Setup + Deployment
 - [Getting Started](https://github.com/fuseumass/dashboard/wiki/Getting-Started)
 - [Updating Existing Instance](https://github.com/fuseumass/dashboard/wiki/Updating-Dashboard)
 - [Deploying to Heroku](https://github.com/fuseumass/dashboard/wiki/Deployment)
 
 <br />
 
-# Dashboard Features
+# Features
 - [Feature Overview](https://github.com/fuseumass/dashboard/wiki/Feature-Overview)
 - [Event Applications](https://github.com/fuseumass/dashboard/wiki/Event-Applications)
 - [Schedule](https://github.com/fuseumass/dashboard/wiki/Schedule)
@@ -26,7 +26,7 @@
 
 <br />
 
-# Dashboard Administration
+# Administration
 - [Administration Overview](https://github.com/fuseumass/dashboard/wiki/Administration-Overview)
 - [Customization](https://github.com/fuseumass/dashboard/wiki/Customization)
 - [Feature Flags](https://github.com/fuseumass/dashboard/wiki/Feature-Flags)
