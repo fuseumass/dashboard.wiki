@@ -33,7 +33,7 @@ The core philosophy behind the way in which questions are stored is that some qu
    * A list of majors is stored in the database for autocompletion, and imported from [`db/application_autocomplete/majors-list.csv`](https://github.com/hackumass/dashboard/blob/master/db/application_autocomplete/majors-list.csv).  ***To load the default set of majors***, run `rake application:autocomplete`
  * Do you have any food allergies? (required)
  * T-Shirt size (required)
- * Resume (required for age > `min_resume_age`)
+ * Resume (optional)
    * Resumes are uploaded into an ***Azure storage container*** using Paperclip, as configured in `config/environments/production.rb`. Set environment variables `AZURE_STORAGE_ACCOUNT`, `AZURE_STORAGE_ACCESS_KEY`, and `AZURE_CONTAINER_NAME`.
    * Resumes are also put through a simplified check, to reduce the possibility of people posting random PDF files as their resume. (Yes, this does happen. A lot.) If this check fails, the application is ***flagged*** to allow for manual checks of the user's application.
  * (All custom fields are inputted into the field here.)
